@@ -20,7 +20,7 @@ The model can be tested on the [Streamlit App](https://butterflies.streamlit.app
    - *Lags*: focus on external factors lagged value - for example, if the temperatures were really high one summer, are the butterflies the year after suffering from this?
 3. __Model iterations__:
     - *Univariate models*: failed to pick up variations in the data 
-    - *Multivariate models*: one of them showed excellent train MAPE score and very good test MAPE score, and was able to pick up the data variations: a Prophet multivariate model. It retained the following external variables: temperatures / rain / O3 / SO2 / air frost / sun as the most predictive. Except for the last two, all of them have a negative impact on the butterfly population.
+    - *Multivariate models*: one of them showed excellent train MAPE score and very good test MAPE score, and was able to pick up the data variations: a Prophet multivariate model. It retained the following external variables: temperatures / rain / O3 / SO2 / air frost / sun as the most predictive. Except for the last two, all of them seem to have a negative impact on the butterfly population.
 4.  __Best model evaluation__: the model is quite good to pick up the general trend and variations but will likely fail to predict the exact next values
 5.  __Forecasts__: after several simulations of external factors variations (aka if the temperatures increase by 10%...) we can see that the butterfly population might suffer from poor external conditions based on the best model tested here, which would need to be further tested to give any final conclusion. More simulations can be done on the [Streamlit App](https://butterflies.streamlit.app/).
 
