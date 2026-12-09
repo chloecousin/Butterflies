@@ -118,7 +118,7 @@ with col8:
     st.markdown("""
                 The best one showed excellent train MAPE score and very good test MAPE score, and was able to pick up the data variations: 
                 a Prophet multivariate model. It retained the following external variables: temperatures / rain / O3 / SO2 / air frost / sun as the most 
-                predictive. Except for the last two, all of them have a negative impact on the butterfly population.
+                predictive. Except for the last two, all of them seem to have a negative impact on the butterfly population.
                 """)
 st.markdown('')
 
@@ -128,6 +128,7 @@ st.markdown('')
 
 st.subheader("5.  __Forecasts__")
 st.markdown("""
-            After several simulations of external factors variations (aka if the temperatures increase by 10%...) we can see that the butterfly 
-            population will suffer from poor external conditions. Simulations of external factors variations can be done on the 🦋 Model App.
+            After several simulations of external factors variations (aka if the temperatures increase by 10%...) we can see that the butterfly population might 
+            suffer from poor external conditions based on the best model tested here, which would need to be further tested to give any final conclusion. 
+            Simulations of external factors variations can be done on the 🦋 Model App.
             """)
